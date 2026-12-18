@@ -34,6 +34,7 @@
 
 ## 文档导航
 
+- [用途与使用方法](USAGE.md)：仓库用途、适合读者、如何阅读/引用/维护，以及官方版本通用上手流程。
 - [官方版本核对](docs/release-verification.md)：官网入口、版本接口、更新日志与官方包元数据。
 - [设备兼容性矩阵](docs/compatibility-matrix.md)：一级页面与功能的只读巡检结果、限制和未测试项。
 - [工程复盘](docs/engineering-notes.md)：版本识别、测试方法、误判来源和发布脱敏原则。
